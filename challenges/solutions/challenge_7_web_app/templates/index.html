@@ -9,7 +9,9 @@
 
     <h1>Hello {{ name or "world" }}</h1>
 
+    <!-- Jinja naming convention -->
     {% if name %}
+      <!-- Clear name from session -->
       <a href="/reset">Change name</a>
     {% else %}
       <form action="/" method="post">
